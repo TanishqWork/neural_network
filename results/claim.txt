@@ -1,0 +1,3 @@
+Falsifiable claim (data-backed, 16 seeds):
+At an achieved sparsity of ~97% (target 97%), saliency (|w*g|) pruning retains 72.7% +/- 13.2% test accuracy vs 53.3% +/- 13.9% for magnitude pruning.
+Gap = +19.3%, standard error = 4.8%, t = 4.0  ->  REAL (|t|=4.0 > 2, ~95% confidence).
