@@ -9,3 +9,7 @@ wheels/
 # Virtual environments
 .venv
 .claude
+
+# Tooling
+.pytest_cache/
+.DS_Store
